@@ -1,9 +1,9 @@
-{ config, pkgs, lib, hostname, username, ... }:
+{ config, pkgs, hostname, username, ... }:
 
 {
   imports = [
     ../../modules/base.nix
-    ../../modules/shell.nix
+    ../../modules/cli.nix
     ./hardware-configuration.nix
   ];
 
@@ -32,37 +32,21 @@
     openFirewall = true;
   };
 
-  # Headless server: drop the audio, printing, and browser bits from base.nix.
-  services.pipewire.enable = lib.mkForce false;
-  security.rtkit.enable = lib.mkForce false;
-  services.printing.enable = lib.mkForce false;
-  programs.firefox.enable = lib.mkForce false;
-
-  # shell.nix configures a Wayland terminal, which is not needed here.
-  programs.foot.enable = lib.mkForce false;
-
   # Access to old Windows/external disks on demand over SSH.
   services.udisks2.enable = true;
   boot.supportedFilesystems = [ "ntfs3" "exfat" "vfat" "ext4" "btrfs" ];
   boot.kernelModules = [ "ntfs3" "exfat" ];
 
   environment.systemPackages = with pkgs; [
-    btop
     dosfstools
-    eza
     exfatprogs
-    fzf
-    git
     gptfdisk
     hdparm
     nvme-cli
     ntfs3g
     parted
-    ripgrep
     smartmontools
-    tmux
     udisks2
-    yazi
   ];
 
   users.users.${username} = {
@@ -70,12 +54,6 @@
     description = "Martin Korff";
     extraGroups = [ "networkmanager" "wheel" "disk" ];
     shell = pkgs.fish;
-    packages = with pkgs; [
-      lazygit
-      ollama
-      opencode
-      zig
-    ];
   };
 
   system.stateVersion = "26.05";

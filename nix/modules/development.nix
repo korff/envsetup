@@ -6,6 +6,7 @@
         gnumake
         meson
         ninja
+        renderdoc
         zig
     ];
 }

@@ -3,9 +3,8 @@
 {
   imports = [
     ../../modules/base.nix
-    ../../modules/shell.nix
+    ../../modules/cli.nix
     ../../modules/desktop.nix
-    ../../modules/packages.nix
     ../../modules/development.nix
     ./hardware-configuration.nix
   ];
@@ -42,22 +41,6 @@
     description = "Martin Korff";
     extraGroups = [ "networkmanager" "wheel" ];
     shell = pkgs.fish;
-    packages = with pkgs; [
-      brave
-      cmus
-      lazygit
-      librewolf
-      ollama
-      opencode
-      reaper
-      renderdoc
-      signal-desktop
-      xwayland-satellite
-      teams-for-linux
-      thunderbird
-      ungoogled-chromium
-      zig
-    ];
   };
 
   system.stateVersion = "26.05";
