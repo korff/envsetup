@@ -22,15 +22,18 @@ in
     fzf
     git
     git-lfs
+    gnupg
     jq
     lazygit
     ncdu
     ollama
     opencode
+    pass
     ripgrep
     rsync
     sd
     stow
+    tldr
     tmux
     tree
     unzip

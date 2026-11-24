@@ -27,6 +27,8 @@
 
   services.printing.enable = true;
 
+  services.teamviewer.enable = true;
+
   programs.firefox.enable = true;
 
   # Terminal emulators and the fonts/GUI helpers they need.
@@ -78,11 +80,18 @@
     alacritty
     brave
     cmus
+    gimp
+    inkscape
     kew
     librewolf
+    mpv
+    rclone
     reaper
+    remmina
     signal-desktop
+    steam
     teams-for-linux
+    teamviewer
     thunderbird
     ungoogled-chromium
     wl-clipboard
