@@ -30,7 +30,6 @@
         specialArgs = {
           hostname = "black-01";
           username = "korff";
-          envsetupRoot = ./..;
           inherit inputs;
         };
         modules = [
@@ -45,7 +44,6 @@
         specialArgs = {
           hostname = "black-server";
           username = "korff";
-          envsetupRoot = ./..;
           inherit inputs;
         };
         modules = [
@@ -57,7 +55,6 @@
         specialArgs = {
           hostname = "black-02";
           username = "korff";
-          envsetupRoot = ./..;
           inherit inputs;
         };
         modules = [
@@ -72,7 +69,6 @@
         specialArgs = {
           hostname = "mko-lnx-01";
           username = "mko";
-          envsetupRoot = ./..;
           inherit inputs;
         };
         modules = [
