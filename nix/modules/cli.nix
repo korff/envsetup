@@ -22,6 +22,7 @@ in
     fzf
     git
     git-lfs
+    git-credential-manager
     gnupg
     jq
     lazygit
