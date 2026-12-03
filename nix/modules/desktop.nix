@@ -55,9 +55,11 @@
     alacritty
     brave
     cmus
+    ghostty
     gimp
     inkscape
     kew
+    kitty
     librewolf
     mpv
     rclone
