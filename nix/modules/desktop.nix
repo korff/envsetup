@@ -27,8 +27,6 @@
 
   services.printing.enable = true;
 
-  services.teamviewer.enable = true;
-
   programs.firefox.enable = true;
 
   # Terminal emulators and the fonts/GUI helpers they need.
@@ -68,7 +66,6 @@
     signal-desktop
     steam
     teams-for-linux
-    teamviewer
     thunderbird
     ungoogled-chromium
     wl-clipboard

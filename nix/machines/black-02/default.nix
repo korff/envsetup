@@ -6,6 +6,7 @@
     ../../modules/cli.nix
     ../../modules/desktop.nix
     ../../modules/development.nix
+    ../../modules/teamviewer.nix
     ./hardware-configuration.nix
   ];
 

@@ -34,6 +34,10 @@
     shell = pkgs.fish;
   };
 
+  specialisation.teamviewer.configuration = {
+    imports = [ ../../modules/teamviewer.nix ];
+  };
+
   system.stateVersion = "26.05";
 
   home-manager = {
