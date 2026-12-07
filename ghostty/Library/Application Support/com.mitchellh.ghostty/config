@@ -1,0 +1,4 @@
+# macOS-specific Ghostty config.
+
+# Override the default font-size on macOS
+font-size = 15
