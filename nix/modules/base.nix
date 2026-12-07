@@ -21,6 +21,17 @@
 
   networking.networkmanager.enable = true;
 
+  # mDNS to publish and resolve .local host names
+  services.avahi = {
+    enable = true;
+    nssmdns4 = true;
+    openFirewall = true;
+    settings.publish = {
+      disable-publishing = false;
+      publish-addresses = true;
+    };
+  };
+
   services.openssh.enable = true;
 
   nixpkgs.config.allowUnfree = true;
